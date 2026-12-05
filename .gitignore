@@ -1,0 +1,11 @@
+# built files
+game/gullhaven.html
+android/app/src/main/assets/index.html
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.apk
+.idea/
+*.iml
+.DS_Store

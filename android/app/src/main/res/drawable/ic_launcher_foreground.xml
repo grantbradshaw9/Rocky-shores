@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- a launch seen from above, heading up the screen, with her wake -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#00000000" android:strokeColor="#E7EEEA" android:strokeAlpha="0.55" android:strokeWidth="2.4" android:strokeLineCap="round"
+        android:pathData="M45,74 L34,90 M63,74 L74,90" />
+    <path android:fillColor="#F2F4F0" android:pathData="M54,26 C62.5,34 66,45 66,57 L66,74 Q66,77 63,77 L45,77 Q42,77 42,74 L42,57 C42,45 45.5,34 54,26 Z" />
+    <path android:fillColor="#B8C3C0" android:pathData="M42,70 L66,70 L66,74 Q66,77 63,77 L45,77 Q42,77 42,74 Z" />
+    <path android:fillColor="#22313A" android:pathData="M47,49 Q47,46 50,46 L58,46 Q61,46 61,49 L61,62 Q61,64 59,64 L49,64 Q47,64 47,62 Z" />
+    <path android:fillColor="#F2B13C" android:pathData="M48.5,47.5 L59.5,47.5 L59.5,51 L48.5,51 Z" />
+</vector>
